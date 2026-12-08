@@ -1,0 +1,7 @@
+# Prose, generated files and saved real output are left exactly as written.
+*.md
+package-lock.json
+next-env.d.ts
+test-results.txt
+smoke-output/
+samples/
